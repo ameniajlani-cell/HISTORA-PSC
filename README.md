@@ -1,3 +1,9 @@
+# HISTORA-PSC
+c'est le repertoire pour le projet histora-psc
+
+
+
+
 # HISTORA — React Frontend
 
 Complete React + Vite frontend for the HISTORA AR museum experience.
@@ -7,7 +13,6 @@ Connected to the **Supabase** backend described in the Backend Guide.
 
 ## Project Structure
 
-```
 histora-react/
 ├── index.html
 ├── vite.config.js
